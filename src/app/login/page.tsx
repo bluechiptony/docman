@@ -44,7 +44,7 @@ export default function LoginComponent() {
           <div className="w-10 h-10 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center">
             <span className="text-white font-semibold">🏠</span>
           </div>
-          <span className="text-white text-xl font-semibold">Docman</span>
+          <span className="text-white text-xl font-semibold">DOCMAN</span>
         </div>
 
         <div className="space-y-4">
@@ -66,8 +66,8 @@ export default function LoginComponent() {
         <div className="w-full max-w-md">
           <div className="mb-8">
             <h1 className="text-3xl font-bold text-gray-900 mb-2">
-              Docman &nbsp;
-              <span className="text-xl italic font-light">For Vic Lawrence And Associates</span>
+              DOCMAN &nbsp;
+              <span className="text-xl italic font-light">For Vic Lawrence and Associates</span>
             </h1>
             <p className="text-gray-600">Sign in to your account</p>
           </div>
