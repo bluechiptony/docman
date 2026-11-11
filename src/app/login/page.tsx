@@ -99,7 +99,7 @@ export default function LoginComponent() {
 
                 {/* Password Field */}
                 <div className="space-y-2">
-                  <Label className="text-sm font-medium text-gray-700">Password</Label>
+                  <Label className="text-sm font-medium text-gray-700">Your Password</Label>
                   <div className="relative">
                     <Input
                       placeholder="••••••••"

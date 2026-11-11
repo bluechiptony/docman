@@ -81,6 +81,10 @@ COPY --from=builder /app/public ./public
 COPY --from=builder /app/package.json ./package.json
 COPY --from=builder /app/node_modules ./node_modules
 
+# Keep application files root-owned; only the runtime cache needs writes.
+RUN mkdir -p /app/.next/cache && chown node:node /app/.next/cache
+USER node
+
 EXPOSE 3000
 
 CMD ["node", "node_modules/next/dist/bin/next", "start"]
