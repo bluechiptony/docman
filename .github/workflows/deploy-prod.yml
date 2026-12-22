@@ -53,7 +53,7 @@ jobs:
         with:
           host: ${{ secrets.SSH_HOST_PROD }}
           username: ${{ secrets.SSH_USERNAME_PROD }}
-          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          key: ${{ secrets.SSH_PRIVATE_KEY_PROD }}
           port: ${{ secrets.SSH_PORT_PROD || 22 }}
           script: |
             set -e
